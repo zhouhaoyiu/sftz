@@ -14,7 +14,7 @@
   "dependencies": {
     "@lucide/vue": "1.82.0",
     "autoprefixer": "^10.7.0",
-    "element-plus": "^2.14.8",
+    "element-plus": "^2.14.9",
     "html2canvas": "^1.4.1",
     "number-precision": "^1.6.0",
     "pinia": "^4.1.0",

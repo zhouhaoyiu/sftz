@@ -192,8 +192,8 @@ importers:
         specifier: ^10.7.0
         version: 10.7.0(postcss@8.5.33)
       element-plus:
-        specifier: ^2.14.8
-        version: 2.14.8(vue@3.5.46(typescript@7.0.2))
+        specifier: ^2.14.9
+        version: 2.14.9(vue@3.5.46(typescript@7.0.2))
       html2canvas:
         specifier: ^1.4.1
         version: 1.4.1
@@ -1146,8 +1146,8 @@ packages:
   electron-to-chromium@1.5.494:
     resolution: {integrity: sha512-Tph7ohL4Xc0ft3DXElYEIVTmPI3H0MtPCTdgtz5AwWGZG6q+vMiT3IzJ3RJX/HJQ8pYzeimQyvi6SsBTOS0nyQ==}
 
-  element-plus@2.14.8:
-    resolution: {integrity: sha512-Z4Br45W9b8vWKvVHSTvbS6rRKmsLjmHCPXICJR6osl35+i+S2LCBs4NN8apLBkQiUh0pzS9labK5eCS7yzDhWw==}
+  element-plus@2.14.9:
+    resolution: {integrity: sha512-ugBD9sxCQNLNhqzQLB2xdtkqGAE395pJ/p8ck8wzKS490lAf6OfANOuZN3+n97fFA7DfTgn/8W+p74e9IIMUYQ==}
     peerDependencies:
       vue: ^3.3.7
 
@@ -2604,7 +2604,7 @@ snapshots:
 
   electron-to-chromium@1.5.494: {}
 
-  element-plus@2.14.8(vue@3.5.46(typescript@7.0.2)):
+  element-plus@2.14.9(vue@3.5.46(typescript@7.0.2)):
     dependencies:
       '@ctrl/tinycolor': 4.3.2
       '@element-plus/icons-vue': 2.3.2(vue@3.5.46(typescript@7.0.2))
