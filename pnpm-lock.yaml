@@ -189,8 +189,8 @@ importers:
         specifier: 1.82.0
         version: 1.82.0(vue@3.5.46(typescript@7.0.2))
       autoprefixer:
-        specifier: ^10.7.0
-        version: 10.7.0(postcss@8.5.33)
+        specifier: ^10.7.1
+        version: 10.7.1(postcss@8.5.33)
       element-plus:
         specifier: ^2.14.8
         version: 2.14.8(vue@3.5.46(typescript@7.0.2))
@@ -1060,8 +1060,8 @@ packages:
   async-validator@4.2.5:
     resolution: {integrity: sha512-7HhHjtERjqlNbZtqNqy2rckN/SpOOlmDliet+lP7k+eKZEjPk3DgyeU9lIXLdeLz0uBbbVp+9Qdow9wJWgwwfg==}
 
-  autoprefixer@10.7.0:
-    resolution: {integrity: sha512-M4rWhYFPp8YSAfqLDT/wRN9trfe/Z/aZLPxrLQJUQRTPrChss2T+hmgaV5770J52bLuGOMzt6Hjl8tEb6YWv5Q==}
+  autoprefixer@10.7.1:
+    resolution: {integrity: sha512-31gytPEDUG/d6BMWYKP32EyyLmA0fxcR1sRuLsaOXrxq4qNVFcRLx9SUuWRqqoNzpynlxcyDHvCuOMjnWNJ9mQ==}
     engines: {node: ^10 || ^12 || >=14}
     hasBin: true
     peerDependencies:
@@ -2530,7 +2530,7 @@ snapshots:
 
   async-validator@4.2.5: {}
 
-  autoprefixer@10.7.0(postcss@8.5.33):
+  autoprefixer@10.7.1(postcss@8.5.33):
     dependencies:
       browserslist: 4.29.6
       caniuse-lite: 1.0.30001828
