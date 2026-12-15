@@ -204,8 +204,8 @@ importers:
         specifier: ^4.1.0
         version: 4.1.0(@vue/devtools-api@8.2.1)(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2))
       read-excel-file:
-        specifier: ^9.3.20
-        version: 9.3.20
+        specifier: ^9.3.26
+        version: 9.3.26
       vue:
         specifier: ^3.5.46
         version: 3.5.46(typescript@7.0.2)
@@ -1181,8 +1181,8 @@ packages:
       picomatch:
         optional: true
 
-  fflate@0.8.3:
-    resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==}
+  fflate@0.8.4:
+    resolution: {integrity: sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==}
 
   fraction.js@5.3.4:
     resolution: {integrity: sha512-1X1NTtiJphryn/uLQz3whtY6jK3fTqoE3ohKs0tT+Ujr1W59oopxmoEh7Lu5p6vBaPbgoM0bzveAW4Qi5RyWDQ==}
@@ -1495,8 +1495,8 @@ packages:
   quansync@1.0.0:
     resolution: {integrity: sha512-5xZacEEufv3HSTPQuchrvV6soaiACMFnq1H8wkVioctoH3TRha9Sz66lOxRwPK/qZj7HPiSveih9yAyh98gvqA==}
 
-  read-excel-file@9.3.20:
-    resolution: {integrity: sha512-vRWkVDwHBzlrc2ic4AdQq43fZLpm/7iAD0vW6Ejmkw66hW90BxZ7zXhLmGSOeNSGKDG6c8Wu9WVecJ1qcpM6XQ==}
+  read-excel-file@9.3.26:
+    resolution: {integrity: sha512-aspy2dl7EDDeZTG5aF2FRaKiKGtQVLlWtRxmOC4t3gvJmxlElXXso6WU/hIZCFdwEXhhxbrG7WdfkrLZcdwf4Q==}
     engines: {node: '>=18'}
 
   readdirp@5.1.1:
@@ -2627,7 +2627,7 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.7
 
-  fflate@0.8.3: {}
+  fflate@0.8.4: {}
 
   fraction.js@5.3.4: {}
 
@@ -2907,9 +2907,9 @@ snapshots:
 
   quansync@1.0.0: {}
 
-  read-excel-file@9.3.20:
+  read-excel-file@9.3.26:
     dependencies:
-      fflate: 0.8.3
+      fflate: 0.8.4
       saxen: 11.2.0
       unzipper-esm: 0.13.3
       worker-f: 0.1.25
