@@ -32,3 +32,5 @@ jobs:
       - run: pnpm run lint
       - run: pnpm run type-check
       - run: pnpm build
+      - name: Run regression tests
+        run: node --test tests/*.test.mjs
