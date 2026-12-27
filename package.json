@@ -29,7 +29,7 @@
     "@vitejs/plugin-vue-jsx": "5.1.7",
     "@vue/tsconfig": "^0.9.1",
     "jsdom": "31.3.0",
-    "oxlint": "1.97.0",
+    "oxlint": "1.99.0",
     "prettier": "^3.10.3",
     "sass": "^1.109.0",
     "typescript": "7.0.2",
